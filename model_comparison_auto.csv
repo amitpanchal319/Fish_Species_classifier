@@ -1,0 +1,6 @@
+Model,Test Accuracy,Precision,Recall,F1-score
+CNN,96.08,0.9,0.88,0.89
+VGG16,99.03,0.99,0.91,0.92
+ResNet50,20.46,0.06,0.15,0.08
+MobileNetV2,99.15,0.97,0.94,0.95
+InceptionV3,97.99,0.98,0.9,0.91

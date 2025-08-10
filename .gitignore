@@ -1,0 +1,28 @@
+# Ignore dataset and models
+dataset/
+models/
+*.h5
+*.hdf5
+
+# Ignore temporary or cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.tmp
+*.log
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore environment and dependency folders
+env/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
